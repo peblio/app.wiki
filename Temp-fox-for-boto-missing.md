@@ -1,4 +1,4 @@
-On a botocore error we need to downgrade python packages. Change requirements.txt ti the following:
+On a botocore error we need to downgrade python packages. Change requirements.txt to the following:
 
 awscli==1.14.34
 credstash==1.14.0
