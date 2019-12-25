@@ -9,5 +9,12 @@ const props = {
 const wrapper = shallow(<InsertToolbar {...props} />);
 `
 
+After the component has been mounted, the wrapper instance can now be used to access elements.
+
+`
+const button = wrapper.find('.buttonClassName');
+expect(toolbarContainer).to.have.lengthOf(1);
+`
+
 
 ### Useful Links:
