@@ -35,6 +35,15 @@ go through componentWillUpdate and componentDidUpdate
 wrapper.setProps({name: 'NewName');
 ```
 
+To click on a intractable element
+```javascript
+wrapper.find('button').simulate('click');
+```
+
+Or to simulate a key press
+```javascript
+wrapper.find('button').simulate('keyDown', { keyCode: 40 });
+```
 
 ### Useful Links:
 https://airbnb.io/enzyme/
