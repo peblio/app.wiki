@@ -13,7 +13,19 @@ After the component has been mounted, the wrapper instance can now be used to ac
 
 ```javascript
 const button = wrapper.find('.buttonClassName');
-expect(toolbarContainer).to.have.lengthOf(1);
+expect(button).to.have.lengthOf(1);
+```
+
+Elements can also be accessed with their html name 
+```javascript
+const button = wrapper.find('button');
+expect(button).to.have.lengthOf(1);
+```
+
+or id
+```javascript
+const button = wrapper.find('#buttonId');
+expect(button).to.have.lengthOf(1);
 ```
 
 
