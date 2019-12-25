@@ -28,5 +28,13 @@ const button = wrapper.find('#buttonId');
 expect(button).to.have.lengthOf(1);
 ```
 
+After the component is mounted, the props can be modified. This would cause the component to 
+go through componentWillUpdate and componentDidUpdate
+
+```javascript
+wrapper.setProps({name: 'NewName');
+```
+
 
 ### Useful Links:
+https://airbnb.io/enzyme/
