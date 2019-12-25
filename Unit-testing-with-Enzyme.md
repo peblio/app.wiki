@@ -9,6 +9,23 @@ const props = {
 const wrapper = shallow(<InsertToolbar {...props} />);
 ```
 
+### Testing Connected React Components
+we have use 'redux-mock-store' to mock the redux store.
+
+```javascript
+const mockStore = configureMockStore();
+const store = mockStore({
+      user: {}
+    });
+    const wrapper = mount(
+      <Provider store={store}>
+        <StudentBirthDateDetails />
+      </Provider>,
+      { context: { store } }
+    );
+
+```
+
 After the component has been mounted, the wrapper instance can now be used to access elements.
 
 ```javascript
