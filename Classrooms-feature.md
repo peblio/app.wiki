@@ -44,3 +44,6 @@
 2 most important features that proved the USP are:
 * Ability for teacher to draft / schedule an assignment
 * Notification's / Feed / Stream tab for children (From my experience, the key problem this solved is children did not need to remember what they need to exactly look for. All latest updates were made available in this section making the child aware may it be a new assignment, an evaluation or more)
+
+### NodeJs api client:
+https://github.com/googleapis/google-api-nodejs-client#google-apis-nodejs-client
