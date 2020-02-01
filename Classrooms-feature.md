@@ -40,6 +40,7 @@
 * In the stream tab, I see all comments that the teacher has returned to me
 
 ### My learning from the past edu project launched in India:
-* 2 most important features that proved the USP are:
-** Ability for teacher to draft / schedule an assignment
-** Notification's / Feed / Stream tab for children (From my experience, the key problem this solved is children did not need to remember what they need to exactly look for. All latest updates were made available in this section making the child aware may it be a new assignment, an evaluation or more)
+
+2 most important features that proved the USP are:
+* Ability for teacher to draft / schedule an assignment
+* Notification's / Feed / Stream tab for children (From my experience, the key problem this solved is children did not need to remember what they need to exactly look for. All latest updates were made available in this section making the child aware may it be a new assignment, an evaluation or more)
