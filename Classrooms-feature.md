@@ -132,7 +132,7 @@ https://developers.google.com/classroom/guides/push-notifications#topic-setup
 ### Horizontal scaling of our backend would bring in another set of complexity because now the notifications cannot be received directly by the server, but another application which in turn invokes one server
 
 
-#First thoughts on suggested approach:
+# First thoughts on suggested approach:
 
 1. Create Classroom
 	{
