@@ -130,3 +130,51 @@ https://developers.google.com/classroom/guides/push-notifications#topic-setup
 # Challenges with Setting up a Pub Sub framework:
 ### Architecting this would be complex as we would have to keep information of what notifications have been consumed and what haven't been
 ### Horizontal scaling of our backend would bring in another set of complexity because now the notifications cannot be received directly by the server, but another application which in turn invokes one server
+
+
+#First thoughts on suggested approach:
+
+1. Create Classroom
+	{
+		Subject
+		Room
+		Notes
+		Teacher Info
+		Class Name
+	}
+
+2. Link ClassRoom to Students
+	{
+		ClassroomId
+		StudentId
+	}
+
+3. Create assignment inside classroom
+	{
+		ClassroomId
+		AssignmentId
+		Assignment name
+		Assignment attachments {
+			Assignment pebl details...
+		}
+		Question
+		Description
+		Due Date
+		Topic
+		Share / Schedule / Draft
+	}
+
+4. Student submission 
+{
+	ClassroomId
+	AssignmentId
+	StudentId
+	Question
+	Description
+	Answer
+	Marks
+	Comments
+	IsCorrected
+}
+
+
