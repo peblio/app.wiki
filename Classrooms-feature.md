@@ -47,3 +47,86 @@
 
 ### NodeJs api client:
 https://github.com/googleapis/google-api-nodejs-client#google-apis-nodejs-client
+
+# Google Classrooms api analysis
+### Create course:
+function createCourse() {
+  var course = {
+    name: '10th Grade Biology',
+    section: 'Period 2',
+    descriptionHeading: 'Welcome to 10th Grade Biology',
+    description: "We'll be learning about about the structure of living creatures from a combination of textbooks, guest lectures, and lab work. Expect to be excited!",
+    room: '301',
+    ownerId: 'me',
+    courseState: 'PROVISIONED'
+  };
+  var course = Classroom.Courses.create(course);
+  Logger.log('Course created: %s (%s)', course.name, course.id)
+}
+
+### Add teacher to cource:
+String courseId = "123456";
+String teacherEmail = "alice@example.edu";
+Teacher teacher = new Teacher().setUserId(teacherEmail);
+try {
+    teacher = service.courses().teachers().create(courseId, teacher).execute();
+    System.out.printf("User '%s' was added as a teacher to the course with ID '%s'.\n",
+            teacher.getProfile().getName().getFullName(), courseId);
+} catch (GoogleJsonResponseException e) {
+    GoogleJsonError error = e.getDetails();
+    if (error.getCode() == 409) {
+        System.out.printf("User '%s' is already a member of this course.\n", teacherEmail);
+    } else {
+        throw e;
+    }
+}
+
+### Enroll student to course:
+String courseId = "123456";
+String enrollmentCode = "abcdef";
+Student student = new Student().setUserId("me");
+try {
+    student = service.courses().students().create(courseId, student)
+            .setEnrollmentCode(enrollmentCode)
+            .execute();
+    System.out.printf("User '%s' was enrolled as a student in the course with ID '%s'.\n",
+            student.getProfile().getName().getFullName(), courseId);
+} catch (GoogleJsonResponseException e) {
+    GoogleJsonError error = e.getDetails();
+    if (error.getCode() == 409) {
+        System.out.println("You are already a member of this course.");
+    } else {
+        throw e;
+    }
+}
+
+### Create assignments:
+courseWork = {
+  'title': 'Ant colonies',
+  'description': 'Read the article about ant colonies and complete the quiz.',
+  'materials': [
+     {'link': { 'url': 'http://example.com/ant-colonies' }},
+     {'link': { 'url': 'http://example.com/ant-quiz' }}
+],
+  'workType': 'ASSIGNMENT',
+  'state': 'PUBLISHED',
+}
+courseWork = service.courses().courseWork().create(
+    courseId='<course ID or alias>', body=courseWork).execute()
+print('Assignment created with ID {0}'.format(courseWork.get('id')))
+
+### Manage Topics:
+topic = {
+    "name": 'Example Topic'
+}
+response = service.courses().topics().create(
+  courseId=<course ID or alias>,
+  body=topic).execute()
+print('Topic created: ', response['name'])
+
+### Receiving Push notifications:
+https://developers.google.com/classroom/guides/push-notifications#topic-setup
+
+# Challenges with Setting up a Pub Sub framework:
+### Architecting this would be complex as we would have to keep information of what notifications have been consumed and what haven't been
+### Horizontal scaling of our backend would bring in another set of complexity because now the notifications cannot be received directly by the server, but another application which in turn invokes one server
