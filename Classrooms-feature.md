@@ -154,10 +154,12 @@ https://developers.google.com/classroom/guides/push-notifications#topic-setup
 		ClassroomId
 		AssignmentId
 		Assignment name
-		Assignment attachments {
-			Assignment pebl details...
-		}
+		Assignment attachments [
+			Assignment pebl details...,
+		        Assignment Links
+		]
 		Question
+		Created dat time
 		Description
 		Due Date
 		Topic
