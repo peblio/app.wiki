@@ -177,6 +177,7 @@ https://developers.google.com/classroom/guides/push-notifications#topic-setup
 	Marks
 	Comments
         IsSubmitted
+        IsLocked
 	IsCorrected
 }
 
