@@ -1,10 +1,11 @@
 # Login Using Peblio
 
-* Given a registered user with peblio,
- When clicks on Login button,
- And Enter valid username and password
- And clicks on Submit button
- Then user should be successfully signed in into their peblio account
+1) **Test Case 1 - Log in using peblio - Success**
+> * Given a registered user with peblio
+> * Click on Login button,
+> * Enter valid username and password
+> * Clicks on Submit button
+> * RESULT : Then user should be successfully signed in into their peblio account
 
 * Given a registered user with peblio
  When clicks on Login button
