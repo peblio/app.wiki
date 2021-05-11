@@ -7,12 +7,13 @@
 > * Clicks on Submit button
 > * RESULT : Then user should be successfully signed in into their peblio account
 
-* Given a registered user with peblio
- When clicks on Login button
- And Enter valid username but invalid password
- And clicks on Submit button
- Then user should not be signed in into their peblio account
- And should see an error "Login failed"
+2) **Test Case 2 - Log in using peblio - Failure**
+> * Given a registered user with peblio
+> * When clicks on Login button
+> * And Enter valid username but invalid password
+> * And clicks on Submit button
+> * Then user should not be signed in into their peblio account
+> * And should see an error "Login failed"
 
 * Given a registered user with peblio
  When clicks on Login button
