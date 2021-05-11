@@ -88,26 +88,28 @@
 
 # Sign up using Google
 
-* Given landing page has been loaded
- When visitor clicks on Signin
- And selects Other and agrees on Terms and Conditions and clicks Next button
- And enters a username that has not been taken already and clicks Next button
- And clicks on Sign up with Peblio button
- And enters valid email and password and confirms password
- And clicks on Sign up with Google 
- And selects a valid signed in google account when prompted
- Then user should be successfully signed up into peblio 
- And taken to their dashoboard
+1) **Test Case 1 - Sign up using peblio - Success**
+> * Given landing page has been loaded
+> * When visitor clicks on Signin
+> * Selects Other and agrees on Terms and Conditions and clicks Next button
+> * Enters a username that has not been taken already and clicks Next button
+> * Clicks on Sign up with Peblio button
+> * Enters valid email and password and confirms password
+> * Clicks on Sign up with Google 
+> * Selects a valid signed in google account when prompted
+> * RESULT : Then user should be successfully signed up into peblio 
+> * RESULT : And taken to their dashoboard
 
+2) **Test Case 2 - Sign up using peblio - Failure**
 * Given landing page has been loaded
- When visitor clicks on Signin
- And selects Other and agrees on Terms and Conditions and clicks Next button
- And enters a username that has not been taken already and clicks Next button
- And clicks on Sign up with Peblio button
- And enters valid email and password and confirms password
- And clicks on Sign up with Google
- And selects an invalid signed in google account when prompted
- Then user should see an error "Google Login error. Please try again after sometime."
+> * When visitor clicks on Signin
+> * Selects Other and agrees on Terms and Conditions and clicks Next button
+> * Enters a username that has not been taken already and clicks Next button
+> * Clicks on Sign up with Peblio button
+> * Enters valid email and password and confirms password
+> * Clicks on Sign up with Google
+> * Selects an invalid signed in google account when prompted
+> * RESULT : Then user should see an error "Google Login error. Please try again after sometime."
 
 
 
