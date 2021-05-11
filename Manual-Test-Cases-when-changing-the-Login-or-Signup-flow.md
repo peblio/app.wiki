@@ -12,16 +12,16 @@
 > * When clicks on Login button
 > * And Enter valid username but invalid password
 > * And clicks on Submit button
-> * Then user should not be signed in into their peblio account
-> * And should see an error "Login failed"
+> * RESULT : Then user should not be signed in into their peblio account
+> * RESULT : And should see an error "Login failed"
 
 3) **Test Case 3 - Log in using peblio - Failure**
 > * Given a registered user with peblio
 > * When clicks on Login button
 > * And Enter invalid username but valid password
 > * And clicks on Submit button
-> * Then user should not be signed in into their peblio account
-> * And should see an error "Login failed"
+> * RESULT : Then user should not be signed in into their peblio account
+> * RESULT : And should see an error "Login failed"
 
 # Login Using Google
 
