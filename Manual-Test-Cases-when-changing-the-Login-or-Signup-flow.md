@@ -62,8 +62,8 @@
 > * RESULT : Then visitor should be an error "Username not available! Please try again"
 > * RESULT : And should not be registeres as a user
 
-3) **Test Case 2 - Sign in using peblio - Success**
-* Given landing page has been loaded
+3) **Test Case 3 - Sign in using peblio - Success**
+> * Given landing page has been loaded
 > * When visitor clicks on Signin
 > * Selects Teacher and agrees on Terms and Conditions and clicks Next button
 > * Enters a username that has not been taken already and clicks Next button
@@ -74,16 +74,17 @@
 > * RESULT : And should receive email to verify account
 > * RESULT : And should be shown message "Please check your email to finish signing up"
 
-* Given landing page has been loaded
- When visitor clicks on Signin
- And selects Other and agrees on Terms and Conditions and clicks Next button
- And enters a username that has not been taken already and clicks Next button
- And clicks on Sign up with Peblio button
- And enters valid email and password and confirms password
- And clicks on Sign up with Peblio 
- Then visitor should be successfully registered as user
- And should receive email to verify account
- And should be shown message "Please check your email to finish signing up"
+4) **Test Case 4 - Sign in using peblio - Success**
+> * Given landing page has been loaded
+> * When visitor clicks on Signin
+> * Selects Other and agrees on Terms and Conditions and clicks Next button
+> * Enters a username that has not been taken already and clicks Next button
+> * Clicks on Sign up with Peblio button
+> * Enters valid email and password and confirms password
+> * Clicks on Sign up with Peblio 
+> * RESULT : Visitor should be successfully registered as user
+> * RESULT : And should receive email to verify account
+> * RESULT : And should be shown message "Please check your email to finish signing up"
 
 # Sign up using Google
 
