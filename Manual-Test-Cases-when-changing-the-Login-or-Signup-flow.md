@@ -15,7 +15,7 @@
 > * Then user should not be signed in into their peblio account
 > * And should see an error "Login failed"
 
-3) **Test Case 2 - Log in using peblio - Failure**
+3) **Test Case 3 - Log in using peblio - Failure**
 > * Given a registered user with peblio
 > * When clicks on Login button
 > * And Enter invalid username but valid password
@@ -25,14 +25,14 @@
 
 # Login Using Google
 
-1) **Test Case 2 - Log in using Google - Success**
+1) **Test Case 1 - Log in using Google - Success**
 > * Given a registered user with peblio using Google Sign in 
 > * When clicks on Login button
 > * And Clicks on Sign in with Google
 > * And selects a valid signed in google account when prompted
 > * Then user should be successfully signed in into their peblio account
 
-1) **Test Case 2 - Log in using Google - Failure**
+2) **Test Case 2 - Log in using Google - Failure**
 > * Given a registered user with peblio using Google Sign in 
 > * When clicks on Login button
 > * And Clicks on Sign in with Google
