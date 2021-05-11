@@ -34,9 +34,9 @@
 
 2) **Test Case 2 - Log in using Google - Failure**
 > * Given a registered user with peblio using Google Sign in 
-> * When clicks on Login button
-> * And Clicks on Sign in with Google
-> * And selects an invalid signed in google account when prompted
+> * Clicks on Login button
+> * Clicks on Sign in with Google
+> * Selects an invalid signed in google account when prompted
 > * RESULT : Then user should see an error "Google Login error. Please try again after sometime."
 
 # Sign up using Peblio
@@ -53,7 +53,7 @@
 > * RESULT : Then visitor should be successfully registered as user
 > * RESULT : And should be taken to the dashboard
 
-1) **Test Case 1 - Sign in using peblio - Failure**
+2) **Test Case 2 - Sign in using peblio - Failure**
 > * Given landing page has been loaded
 > * When visitor clicks on Signin
 > * Selects Student and agrees on Terms and Conditions and clicks Next button
@@ -62,16 +62,17 @@
 > * RESULT : Then visitor should be an error "Username not available! Please try again"
 > * RESULT : And should not be registeres as a user
 
+3) **Test Case 2 - Sign in using peblio - Success**
 * Given landing page has been loaded
- When visitor clicks on Signin
- And selects Teacher and agrees on Terms and Conditions and clicks Next button
- And enters a username that has not been taken already and clicks Next button
- And clicks on Sign up with Peblio button
- And enters valid email and password and confirms password
- And clicks on Sign up with Peblio 
- Then visitor should be successfully registered as user
- And should receive email to verify account
- And should be shown message "Please check your email to finish signing up"
+> * When visitor clicks on Signin
+> * Selects Teacher and agrees on Terms and Conditions and clicks Next button
+> * Enters a username that has not been taken already and clicks Next button
+> * Clicks on Sign up with Peblio button
+> * Enters valid email and password and confirms password
+> * Clicks on Sign up with Peblio 
+> * RESULT : Then visitor should be successfully registered as user
+> * RESULT : And should receive email to verify account
+> * RESULT : And should be shown message "Please check your email to finish signing up"
 
 * Given landing page has been loaded
  When visitor clicks on Signin
