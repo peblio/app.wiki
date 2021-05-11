@@ -41,24 +41,26 @@
 
 # Sign up using Peblio
 
-* Given landing page has been loaded
- When visitor clicks on Signin
- And selects Student and agrees on Terms and Conditions and clicks Next button
- And selects Birth Month as March and selects Birth Year as 1980 and clicks Next button
- And enters a username that has not been taken already and clicks Next button
- And clicks on Sign up with Peblio button
- And enters valid email and password and confirms password
- And clicks on Sign up with Peblio 
- Then visitor should be successfully registered as user
- And should be taken to the dashboard
+1) **Test Case 1 - Sign in using peblio - Success**
+> * Given landing page has been loaded
+> * When visitor clicks on Signin
+> * Selects Student and agrees on Terms and Conditions and clicks Next button
+> * Selects Birth Month as March and selects Birth Year as 1980 and clicks Next button
+> * Enters a username that has not been taken already and clicks Next button
+> * Clicks on Sign up with Peblio button
+> * Enters valid email and password and confirms password
+> * Clicks on Sign up with Peblio 
+> * RESULT : Then visitor should be successfully registered as user
+> * RESULT : And should be taken to the dashboard
 
-* Given landing page has been loaded
- When visitor clicks on Signin
- And selects Student and agrees on Terms and Conditions and clicks Next button
- And selects Birth Month as March and selects Birth Year as 1980 and clicks Next button
- And enters a username that has already been taken and clicks Next button
- Then visitor should be an error "Username not available! Please try again"
- And should not be registeres as a user
+1) **Test Case 1 - Sign in using peblio - Failure**
+> * Given landing page has been loaded
+> * When visitor clicks on Signin
+> * Selects Student and agrees on Terms and Conditions and clicks Next button
+> * Selects Birth Month as March and selects Birth Year as 1980 and clicks Next button
+> * Enters a username that has already been taken and clicks Next button
+> * RESULT : Then visitor should be an error "Username not available! Please try again"
+> * RESULT : And should not be registeres as a user
 
 * Given landing page has been loaded
  When visitor clicks on Signin
